@@ -1,0 +1,18 @@
+{
+  "background_color": "#ffffff",
+  "description": "QADAM — персональный навигатор возможностей для школьников Казахстана",
+  "dir": "ltr",
+  "display": "standalone",
+  "name": "QADAM",
+  "orientation": "portrait",
+  "scope": "/youthera-app/",
+  "short_name": "QADAM",
+  "start_url": "/youthera-app/",
+  "theme_color": "#08172d",
+  "lang": "en",
+  "categories": [
+    "education",
+    "lifestyle",
+    "productivity"
+  ]
+}
